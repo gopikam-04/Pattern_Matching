@@ -1,0 +1,9 @@
+build/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.user
+.vs/
+.vscode/
+annotated_results/

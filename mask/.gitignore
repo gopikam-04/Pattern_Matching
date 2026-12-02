@@ -1,0 +1,38 @@
+# Build output (CMake + MSVC)
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.slnx
+*.dir/
+*.tlog/
+
+# Compiled binaries
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.exp
+
+# IDE / editor
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.user
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Runtime artifacts produced by the app
+annotated_results/
